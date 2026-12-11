@@ -10,6 +10,13 @@
     "type": "git",
     "url": "https://github.com/reupen/yuo.be"
   },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^12",
+      "onFail": "download"
+    }
+  },
   "scripts": {
     "check": "astro check --minimumFailingSeverity hint",
     "dev": "astro dev",
@@ -17,7 +24,7 @@
     "build": "astro build",
     "format:check": "prettier -c .",
     "lint": "eslint --max-warnings 0 .",
-    "lint:fix": "npm run lint -- --fix",
+    "lint:fix": "pnpm run lint -- --fix",
     "preview": "astro preview",
     "astro": "astro"
   },

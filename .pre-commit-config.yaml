@@ -4,6 +4,9 @@ ci:
     - eslint
     - stylelint
     - astro-check
+
+exclude: ^pnpm-lock.yaml$
+
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0
@@ -16,22 +19,22 @@ repos:
     hooks:
       - id: prettier
         name: prettier
-        entry: npm exec --no -- prettier --write --ignore-unknown
+        entry: pnpm exec -- prettier --write --ignore-unknown
         language: system
         types: [text]
       - id: eslint
         name: eslint
-        entry: npm exec --no -- eslint --fix --max-warnings 0 --no-warn-ignored
+        entry: pnpm exec -- eslint --fix --max-warnings 0 --no-warn-ignored
         language: system
         files: \.([cm]?(j|t)sx?|astro|mdx)$
         exclude: ^src/env\.d\.ts$
       - id: stylelint
         name: stylelint
-        entry: npm exec --no -- stylelint --fix
+        entry: pnpm exec -- stylelint --fix
         language: system
         files: ".pcss$"
       - id: astro-check
         name: astro check
-        entry: npm exec --no -- astro check --minimumFailingSeverity hint
+        entry: pnpm exec -- astro check --minimumFailingSeverity hint
         language: system
         pass_filenames: false
