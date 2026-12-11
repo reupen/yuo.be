@@ -3,21 +3,22 @@ import { DownloadList, DownloadListItem } from "@/components"
 import DownloadLayout from "@/layouts/DownloadLayout.astro"
 
 const title = "Colour fonts"
-const description = "A build of Twemoji as a colour font"
+const description = "A build of Twemoji as a colour OpenType (.ttf) font"
 const repo = "colour-fonts"
 ---
 
 <DownloadLayout metaDescription={description} repo={repo} title={title}>
   <p>
-    This page aims to provide{" "}
+    This page aims to provide OpenType{" "}
     <a
       href="https://learn.microsoft.com/en-gb/typography/opentype/spec/colr"
       rel="noreferrer"
     >
       COLRv0
     </a>{" "}
-    builds of emoji fonts, compatible with Columns UI and other applications
-    that can render colour fonts.
+    builds (with the .ttf extension) of emoji fonts, compatible with{" "}
+    <a href="/columns-ui">Columns UI</a> and other applications that can render
+    colour fonts.
   </p>
   <p>
     Currently, a COLRv0 build of{" "}
@@ -37,15 +38,15 @@ const repo = "colour-fonts"
     ⁉, ™ and ℹ. This is to avoid problems with font fallback that may make it
     more difficult to use the non-emoji versions of those characters.
   </p>
-  <p>The standard version includes all available emojis.</p>
+  <p>The standard variant includes all available emojis.</p>
   <p>
-    The no-keycap version is recommended unless you specifically need any of the
+    The no-keycap variant is recommended unless you specifically need any of the
     omitted emojis.
   </p>
   <h2>Usage</h2>
   <p>
-    To use the font, you must install it and set the relevant emoji characters
-    to use the Twemoji COLRv0 font.
+    To use the font, you must install it and use the Twemoji COLRv0 font for the
+    relevant emoji characters.
   </p>
   <p>
     In Columns UI, you can use{" "}
@@ -53,7 +54,7 @@ const repo = "colour-fonts"
     <a href="https://columns-ui.readthedocs.io/page/other/text-styling.html#set-format">
       playlist view and other supported locations
     </a>{" "}
-    to switch to the font for specific characters.
+    to use the font for specific characters.
   </p>
   <p>
     You can also use the{" "}
