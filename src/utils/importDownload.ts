@@ -21,6 +21,9 @@ export async function importDownload(filename: string) {
       url = (await import(`../assets/downloads/${path.name}.fb2k-component`))
         .default
       break
+    case ".ttf":
+      url = (await import(`../assets/downloads/${path.name}.ttf`)).default
+      break
     default:
       throw new Error(`Unhandled download file extension: ${path.ext}`)
   }

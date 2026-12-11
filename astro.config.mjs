@@ -47,7 +47,7 @@ export default defineConfig({
     },
   },
   vite: {
-    assetsInclude: ["**/*.7z", "**/*.fb2k-component"],
+    assetsInclude: ["**/*.{7z,fb2k-component}"],
     build: {
       rollupOptions: {
         output: {

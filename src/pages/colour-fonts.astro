@@ -1,0 +1,90 @@
+---
+import { DownloadList, DownloadListItem } from "@/components"
+import DownloadLayout from "@/layouts/DownloadLayout.astro"
+
+const title = "Colour fonts"
+const description = "A build of Twemoji as a colour font"
+const repo = "colour-fonts"
+---
+
+<DownloadLayout metaDescription={description} repo={repo} title={title}>
+  <p>
+    This page aims to provide{" "}
+    <a
+      href="https://learn.microsoft.com/en-gb/typography/opentype/spec/colr"
+      rel="noreferrer"
+    >
+      COLRv0
+    </a>{" "}
+    builds of emoji fonts, compatible with Columns UI and other applications
+    that can render colour fonts.
+  </p>
+  <p>
+    Currently, a COLRv0 build of{" "}
+    <a href="https://github.com/jdecked/twemoji" rel="noreferrer">
+      @jdecked’s fork of Twemoji
+    </a>{" "}
+    is available.
+  </p>
+  <h2>Font variants</h2>
+  <p>Two variants of the font are provided:</p>
+  <ul>
+    <li>no keycap</li>
+    <li>standard</li>
+  </ul>
+  <p>
+    The no-keycap variant omits emoji versions of #, the digits 1 to 9, ©, ®, ‼,
+    ⁉, ™ and ℹ. This is to avoid problems with font fallback that may make it
+    more difficult to use the non-emoji versions of those characters.
+  </p>
+  <p>The standard version includes all available emojis.</p>
+  <p>
+    The no-keycap version is recommended unless you specifically need any of the
+    omitted emojis.
+  </p>
+  <h2>Usage</h2>
+  <p>
+    To use the font, you must install it and set the relevant emoji characters
+    to use the Twemoji COLRv0 font.
+  </p>
+  <p>
+    In Columns UI, you can use{" "}
+    <code>$set_format(font-family: Twemoji COLRv0)</code> in the{" "}
+    <a href="https://columns-ui.readthedocs.io/page/other/text-styling.html#set-format">
+      playlist view and other supported locations
+    </a>{" "}
+    to switch to the font for specific characters.
+  </p>
+  <p>
+    You can also use the{" "}
+    <a href="https://columns-ui.readthedocs.io/page/other/text-rendering.html#use-alternative-emoji-font-selection-logic">
+      Use alternative emoji font selection logic
+    </a>{" "}
+    option to change the default emoji font in built-in panels.
+  </p>
+  <p></p>
+  <h2>Downloads</h2>
+  <h3>Version 2.2</h3>
+  <p>
+    Based on{" "}
+    <a href="https://github.com/jdecked/twemoji/releases/tag/v17.0.3">
+      version 17.0.3 of jdecked/twemoji
+    </a>
+    .
+  </p>
+  <DownloadList>
+    <DownloadListItem
+      filename="twemoji-colrv0--no-keycap.ttf"
+      label="No keycap variant"
+    />
+    <DownloadListItem filename="twemoji-colrv0.ttf" label="Standard variant" />
+  </DownloadList>
+  <h2>Licence</h2>
+  <p>
+    The graphics in the font use the CC BY 4.0 licence. See the{" "}
+    <a href="https://github.com/jdecked/twemoji#license" rel="noreferrer">
+      jdecked/twemoji repo
+    </a>{" "}
+    for more details.
+  </p>
+</DownloadLayout>
