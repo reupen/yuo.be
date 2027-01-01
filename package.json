@@ -56,7 +56,7 @@
     "eslint-plugin-astro": "^3.2.2",
     "eslint-plugin-jsx-a11y-x": "^0.2.0",
     "eslint-plugin-perfectionist": "^5.14.0",
-    "globals": "^17.8.0",
+    "globals": "^17.15.1",
     "html-to-text": "^10.0.1",
     "mediabunny": "^1.66.5",
     "mime": "^4.1.0",
